@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# IBI’S DISHES
 
-# Run and deploy your AI Studio app
+A website and brand redesign for IBI’S DISHES, a family-run food delivery business.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/8d467bee-49eb-4096-bc13-ae16a50d3f70
+- **Menu:** browse the dishes on offer
+- **Cart:** add items to a cart while browsing
+- **Refreshed identity:** new logo and an orange and green colour palette
 
-## Run Locally
+## Built with
 
-**Prerequisites:**  Node.js
+- HTML, CSS and JavaScript
 
+## Getting started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+git clone https://github.com/ayo0817/ibis-dishes.git
+cd ibis-dishes
+```
+
+Then open `index.html` in your browser.
+
+## My role
+
+Freelance web design and development: website redesign and logo.
+
+## Author
+
+**Ayomide Adeagbo**
+
+- GitHub: [@ayo0817](https://github.com/ayo0817)
+- LinkedIn: [Ayomide Adeagbo](https://linkedin.com/in/ayomide-adeagbo-7662a436a)
