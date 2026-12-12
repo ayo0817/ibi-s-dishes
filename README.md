@@ -11,6 +11,7 @@ A website and brand redesign for IBI’S DISHES, a family-run food delivery busi
 ## Built with
 
 - HTML, CSS and JavaScript
+- Google AI Studio(AI-assisted development)
 
 ## Getting started
 
